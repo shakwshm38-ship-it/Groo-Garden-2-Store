@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>متجر جارديان</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="landing-page" class="page"><div class="container"><h1>✨ متجر جارديان ✨</h1><button onclick="showPage('login-page')">تسجيل دخول</button><button onclick="showPage('register-page')" style="background:#555;">إنشاء حساب جديد</button></div></div>
+    <div id="login-page" class="page hidden"><div class="container"><h2>تسجيل دخول</h2><input type="text" id="log-u" placeholder="الاسم"><input type="password" id="log-p" placeholder="كلمة المرور"><button onclick="login()">دخول</button><button onclick="showPage('landing-page')" style="background:#555;">عودة</button></div></div>
+    <div id="register-page" class="page hidden"><div class="container"><h2>إنشاء حساب</h2><input type="text" id="reg-u" placeholder="الاسم"><input type="password" id="reg-p" placeholder="كلمة المرور"><input type="number" id="reg-age" placeholder="العمر"><input type="text" id="reg-country" placeholder="الجنسية"><input type="text" id="reg-disc" placeholder="ديسكورد"><input type="text" id="reg-snap" placeholder="سناب"><input type="text" id="reg-whats" placeholder="واتساب"><input type="text" id="reg-tik" placeholder="تيك توك"><button onclick="register()">حفظ</button><button onclick="showPage('landing-page')" style="background:#555;">عودة</button></div></div>
+    <div id="store-page" class="page hidden"><nav style="background:#28a745; padding:15px; color:white; display:flex; justify-content:space-between;"><span id="user-display"></span><div><button onclick="showAdminPage()" style="width:auto; background:gold; color:black;">🔑 الإدارة</button><button onclick="logout()" style="width:auto; background:red;">خروج</button></div></nav><div class="main-content" id="store-area"></div></div>
+    <div id="admin-page" class="page hidden"><div class="sidebar"><h3>⚙️ الإدارة</h3><button onclick="showAdd()">➕ إضافة منتج</button><button onclick="showEditList()">✏️ تعديل</button><button onclick="showStorePage()">🔙 المتجر</button></div><div class="main-content" id="adm-area"></div></div>
+    <div id="profile-edit-page" class="page hidden"><div class="container"><h2>تعديل ملفك</h2><input type="number" id="edit-age" placeholder="العمر"><input type="text" id="edit-country" placeholder="الجنسية"><input type="text" id="edit-disc" placeholder="ديسكورد"><input type="text" id="edit-snap" placeholder="سناب"><input type="text" id="edit-whats" placeholder="واتساب"><input type="text" id="edit-tik" placeholder="تيك توك"><button onclick="saveProfileChanges()">حفظ</button><button onclick="showStorePage()" style="background:#555;">رجوع</button></div></div>
+    
+    <!-- الفريم الخاص بالطلب -->
+    <div id="order-modal" class="page hidden" style="position:fixed; top:20%; left:30%; width:40%; background:white; padding:20px; border:2px solid #28a745; z-index:1000; border-radius:10px;">
+        <h2>إتمام الطلب</h2>
+        <input type="number" id="order-qty" placeholder="الكمية المطلوبة">
+        <input type="text" id="order-roblox" placeholder="اسم حسابك في روبلوكس">
+        <input type="text" id="order-contact" placeholder="طريقة التواصل (واتس/ديسكورد)">
+        <button onclick="confirmOrder()">تأكيد الطلب</button>
+        <button onclick="document.getElementById('order-modal').classList.add('hidden')" style="background:red;">إلغاء</button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

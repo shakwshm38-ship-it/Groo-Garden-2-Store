@@ -1,0 +1,10 @@
+body { font-family: 'Segoe UI', sans-serif; background: #f4f4f4; margin: 0; direction: rtl; }
+.page { display: block; } .hidden { display: none; }
+.container { background: white; padding: 20px; border-radius: 15px; border: 2px solid #28a745; width: 350px; margin: 50px auto; text-align: center; }
+.sidebar { width: 25%; height: 100vh; background: #222; color: white; position: fixed; left: 0; padding: 20px; }
+.main-content { width: 75%; float: right; padding: 20px; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
+.product-card { background: white; padding: 15px; border: 1px solid #ddd; border-radius: 10px; text-align: center; }
+.product-card img { width: 150px; height: 150px; object-fit: cover; border-radius: 5px; }
+input { width: 100%; padding: 8px; margin: 5px 0; border: 1px solid #ccc; border-radius: 5px; }
+button { width: 100%; padding: 10px; background: #28a745; color: white; border: none; border-radius: 5px; cursor: pointer; margin-top: 5px; }
+button:disabled { background: #ccc !important; }
